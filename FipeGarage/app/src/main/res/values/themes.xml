@@ -1,0 +1,3 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Compose uses Material3 theme set in Manifest -->
+</resources>
